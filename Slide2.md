@@ -1,0 +1,1 @@
+[![](https://i.imgur.com/9R3kry0.png)](Slide3)
